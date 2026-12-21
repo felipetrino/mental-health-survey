@@ -10,7 +10,7 @@ An anonymous, multiple-choice online mental health survey built incrementally al
 
 ## Development Roadmap (The Odin Project Sequence)
 
-- [ ] **Foundations — HTML Foundations:** Semantic structure of all three pages (`index.html`, `quiz.html`, `result.html`) connected via relative links, using headings, paragraphs, and lists (no forms yet)
+- [x] **Foundations — HTML Foundations:** Semantic structure of all three pages (`index.html`, `quiz.html`, `result.html`) connected via relative links, using headings, paragraphs, and lists (no forms yet)
 - [ ] **Foundations — CSS & Flexbox:** Visual styling, typography, spacing, and layout across all three pages
 - [ ] **Foundations — JavaScript Basics:** Core logic for random code generation, score calculation, and basic DOM interaction
 - [ ] **Intermediate HTML and CSS:** Replace placeholder lists with accessible HTML forms (`<form>`, radio inputs, `<label>`, `<fieldset>`, text input) and refine layouts with CSS Grid
